@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3 uid="uid://dgwvjollec15j"]
+
+[ext_resource type="Script" path="res://Player.gd" id="1_ssamc"]
+[ext_resource type="Texture2D" path="res://icon.svg" id="2_f5ycr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qgl8i"]
+size = Vector2(32, 32)
+
+[node name="Player" type="CharacterBody2D" groups=[
+"players",
+]]
+script = ExtResource("1_ssamc")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_f5ycr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_qgl8i")

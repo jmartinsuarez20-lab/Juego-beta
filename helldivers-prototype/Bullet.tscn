@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://b1v2w3x4y5z6"]
+
+[ext_resource type="Script" path="res://Bullet.gd" id="1_abcde"]
+[ext_resource type="Texture2D" path="res://bullet.svg" id="2_fghij"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_klmno"]
+size = Vector2(8, 16)
+
+[node name="Bullet" type="Area2D"]
+script = ExtResource("1_abcde")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_fghij")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_klmno")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="."]
